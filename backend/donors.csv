@@ -1,0 +1,6 @@
+name,surname,email,phone_number,blood_group,date_of_birth,address,city,pincode,password
+string,string,string,string,string,string,string,string,string,string
+Vaishnavi,Reddy,Vnagarju@gmail.com,9108123417,B+,04-10-2004,abc,sedam,585222,Vaishu2004*
+Sai,Reddy,sai@gmail.com,,,,xyz,Bengaluru,585226,Sai@123
+Ammu,Sree,abc@gmail.com,,,,xyz,Bengaluru,585226,Ammu@123
+SaiM,Reddy,saim@gmail.com,,,,xyz,Bengaluru,585226,Va@123
